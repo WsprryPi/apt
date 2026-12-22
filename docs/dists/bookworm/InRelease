@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: WsprryPi
+Label: WsprryPi
+Suite: bookworm
+Codename: bookworm
+Date: Tue, 22 Dec 2026 14:32:21 GMT
+Valid-Until: Tue, 29 Dec 2026 14:32:21 GMT
+Architectures: arm64 armhf
+Components: main testing development
+Acquire-By-Hash: yes
+SHA256:
+ 950c793d7012c488d2b961df586f26796e2ae6e683c117dbcaa190e5ffeb79ca 1683 main/binary-arm64/Packages
+ 2f81896cef5df32ca1e54bea8db39d9ea77f97639d88942019e891e9d9f57a92 887 main/binary-arm64/Packages.gz
+ 34ff9925a572b60f3baf4e4df7a608aebdc41872f49b90c0c6b74ddccb4daf67 2229 testing/binary-arm64/Packages
+ 87727679954c9045f202db7f3c7eb18ee97568941cc9200a6d65f2ae0157ce92 859 testing/binary-arm64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 development/binary-arm64/Packages
+ 9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64 20 development/binary-arm64/Packages.gz
+ facb9e03989b2ef455beafd662423d094f04f9d4275735f370adf59c1b0ad17e 1683 main/binary-armhf/Packages
+ e98f392811648b9ca4659a7c193669f272e323142518981750f74d71d3393eb4 886 main/binary-armhf/Packages.gz
+ 7a9d0b56ceac4d440b4e08c949fd4a82d00b8c57a9ac964b504789c96ec19a5e 2250 testing/binary-armhf/Packages
+ 8a5c093d673a93ffe182a598a37be97846030db1750570341224557c436ee8ac 866 testing/binary-armhf/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 development/binary-armhf/Packages
+ 9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64 20 development/binary-armhf/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAEBCAA5FiEEAvJAN+zHdeyZdVpM621qS2MGPjIFAmsqruMbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEOttaktjBj4yDScP/1LCkL45d4CxbQSajn8X
+icmUQudJfCclRO6Duk652lyHq3PZkmjN3hu6bcxANwXnmNRyLf6WfsWbUKnZe+IM
+Ydmk1wAHOlPQ/ZSifZgY/6pbdHCnYOyriUK41fqVxqzS35+4SdyGwIfchb54m5Zg
+enAWrcnqWQEI2lsZANYvWuqtgmg8YWe5oYuZjG2B2ZJJBuCNuGGYsVwwxHOfSDGj
+OehitWtRq13xl7RCn33FBrR1fl5l74JcTJwSrwp5mjVK9rh71H9L7XumSdB7tYZj
+GyOO8qofhMCYEmkj6bRK99GJp5VskvWhNNW7IpfhNwyXOzKD2uyFfiGZGrtS0AUh
+5MJPgQWbEOnOnNhMiLJ2ms1QFmh+FEXhJiR65R9UiTcJWOW8sTWAfpau6cNdkve+
+3wXuYjdHJ5VQK6GYmLwaLzJ7WpaLtzkwPubG1IlO1bTMXPqMrwpG3MY/P+Vt4f06
+d7rmosEVpi+kWfczBQ14ub63fYe2TFrxR8JqExSZ6lFturmOW7VeRrg8Rfg/KbTm
+78O+7N/idcTX9lulw+dyY8vv871PB7u4O8YUbPkv5VzCmf2iAIlr0lmLTrYtP6kr
+0j04AyGz+LI3YAqZBHSbQvVdhNf743mypkoxgRKiFES2GTgJ2PerHbcUP0ht7FQg
+PhiAeVHPtV60nz87ZUQJFHzi
+=ygvp
+-----END PGP SIGNATURE-----

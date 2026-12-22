@@ -1,0 +1,42 @@
+Package: picotool
+Version: 2.3.1-1+wsprrypi12u1
+Architecture: armhf
+Section: utils
+Priority: optional
+Maintainer: WsprryPi Project <noreply@github.com>
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 11), libusb-1.0-0 (>= 2:1.0.8)
+Description: Raspberry Pi Pico USB tool (WsprryPi build for bookworm)
+ Shared command-line tool for inspecting and programming Pico devices.
+Filename: pool/apt-20261222.1/picotool_2.3.1-1+wsprrypi12u1_armhf.deb
+Size: 407696
+SHA256: 617cc77bbfa684633277da57ddd3fbbd833dbce9084676d85d30f23bfc3d8a37
+
+Package: rp1-gpclk-dkms
+Version: 2.0.4-1
+Architecture: all
+Maintainer: Lee Bussy <lee@bussy.org>
+Installed-Size: 413
+Pre-Depends: python3
+Depends: dkms (>= 3.0.10), dkms (<< 3.3), adduser, debconf, make, gcc-aarch64-linux-gnu, device-tree-compiler, openssl, zstd
+Section: kernel
+Priority: optional
+Homepage: https://github.com/WsprryPi/RP1-GPCLK-DKMS
+Description: DKMS source for the Raspberry Pi RP1 GPCLK module
+ Stock-kernel out-of-tree module providing bounded RP1 GPCLK0 control for
+ WsprryPi. The package installs DKMS source and inactive GPIO4 and GPIO20
+ device-tree overlays. It does not enable an overlay or load the module.
+Filename: pool/apt-20261222.1/rp1-gpclk-dkms_2.0.4-1_all.deb
+Size: 95004
+SHA256: 624d06f2b293741f4cb1f280fafeb689d16d7348ef2fc9e1520c49e6d0981d59
+
+Package: wsprrypi-archive-keyring
+Version: 1
+Architecture: all
+Section: misc
+Priority: optional
+Maintainer: WsprryPi Project <noreply@github.com>
+Description: OpenPGP public keys for the WsprryPi APT archive
+Filename: pool/apt-20261222.1/wsprrypi-archive-keyring_1_all.deb
+Size: 20672
+SHA256: ed3c3d2b304ff90f3a0d2cdfbda5b731229273be95282846d36671c933be8fec
+
