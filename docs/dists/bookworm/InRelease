@@ -5,8 +5,8 @@ Origin: WsprryPi
 Label: WsprryPi
 Suite: bookworm
 Codename: bookworm
-Date: Tue, 22 Dec 2026 14:32:21 GMT
-Valid-Until: Tue, 29 Dec 2026 14:32:21 GMT
+Date: Tue, 22 Dec 2026 21:31:17 GMT
+Valid-Until: Sun, 20 Jun 2027 21:31:17 GMT
 Architectures: arm64 armhf
 Components: main testing development
 Acquire-By-Hash: yes
@@ -25,18 +25,18 @@ SHA256:
  9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64 20 development/binary-armhf/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAEBCAA5FiEEAvJAN+zHdeyZdVpM621qS2MGPjIFAmsqruMbFIAAAAAABAAO
-bWFudTIsMi41KzEuMTIsMCwzAAoJEOttaktjBj4yDScP/1LCkL45d4CxbQSajn8X
-icmUQudJfCclRO6Duk652lyHq3PZkmjN3hu6bcxANwXnmNRyLf6WfsWbUKnZe+IM
-Ydmk1wAHOlPQ/ZSifZgY/6pbdHCnYOyriUK41fqVxqzS35+4SdyGwIfchb54m5Zg
-enAWrcnqWQEI2lsZANYvWuqtgmg8YWe5oYuZjG2B2ZJJBuCNuGGYsVwwxHOfSDGj
-OehitWtRq13xl7RCn33FBrR1fl5l74JcTJwSrwp5mjVK9rh71H9L7XumSdB7tYZj
-GyOO8qofhMCYEmkj6bRK99GJp5VskvWhNNW7IpfhNwyXOzKD2uyFfiGZGrtS0AUh
-5MJPgQWbEOnOnNhMiLJ2ms1QFmh+FEXhJiR65R9UiTcJWOW8sTWAfpau6cNdkve+
-3wXuYjdHJ5VQK6GYmLwaLzJ7WpaLtzkwPubG1IlO1bTMXPqMrwpG3MY/P+Vt4f06
-d7rmosEVpi+kWfczBQ14ub63fYe2TFrxR8JqExSZ6lFturmOW7VeRrg8Rfg/KbTm
-78O+7N/idcTX9lulw+dyY8vv871PB7u4O8YUbPkv5VzCmf2iAIlr0lmLTrYtP6kr
-0j04AyGz+LI3YAqZBHSbQvVdhNf743mypkoxgRKiFES2GTgJ2PerHbcUP0ht7FQg
-PhiAeVHPtV60nz87ZUQJFHzi
-=ygvp
+iQJPBAEBCAA5FiEEAvJAN+zHdeyZdVpM621qS2MGPjIFAmsq7MEbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEOttaktjBj4yJlcP/3Hc6xi/hPKV2o/2syhz
+7hrZe9JhZkxzmJ0R24cRuaZHmrVA+JvVfGTiVxjnHJja826L8yKY+odvcy6KlGEn
+UwVq1CxxgMoHnD027kYnnNGDroFZ3GwXZI/ZTk9mRkoxNgcKbguh34xi2TQxwhYO
+cRbtpoBuk46Ssk3OzAT5TZMDwmIYem87xxOkd41z4x5RqdZVnQAwEdkxahGYrQvP
+0zEanvdzcoq4kJFvExF5nH8XbeOkTXCWrxn+0Tgw41fYjQlNQ140q/WEJmejughe
+LN32bGNiJPT1DKNRaSOJezOIjcl8QV1+4oU2gC64dAfEcN/japoB9sYmNmmc2x1G
+kjqlIK3405HC3P8VaT7p98vcxcA5BUXO/DgTbji6Ps8yj1nlpnlm6fF0KITqLcBs
+9Ce1Wlb7JwiBwq3jNOHNAW5R0DACH6l9oGniFa0MnQunYG9uNLHVqCSRtRX/cd5p
+3ETFvm6vtoIPCgxHrntf/dxxHiV1UBZEZ3jyLemt57Hho3dxKpqaUyT5kjO1djbg
+gxCrgMHojvcpFIk27EaUjPg5MLi6SqUx56ZcJFUI4ARJ+8vw3ZJiq9559hKAyRns
+NEaZXtHItME3SjPvW4k0MD1OOmnol50GNxPSToWJVYvxtXuN5VN+X1pI4FVaY1ch
+cw06QC8jxEBPloFrmrmCgA21
+=k4bi
 -----END PGP SIGNATURE-----
