@@ -1,0 +1,50 @@
+Package: wsprrypi-core
+Source: wsprrypi
+Version: 4.0.0~rc.2.7-1+bookworm.7
+Architecture: arm64
+Maintainer: WsprryPi Project <noreply@github.com>
+Installed-Size: 18431
+Pre-Depends: python3
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34), libgcc-s1 (>= 4.5), libgpiod2 (>= 1.5.1), libsqlite3-0 (>= 3.7.14), libssl3 (>= 3.0.0), libstdc++6 (>= 12), libsystemd0, systemd, passwd, udev, age, ca-certificates, libusb-1.0-0, chrony | time-daemon, picotool (>= 2.3.0), picotool (<< 3~), rp1-gpclk-dkms (>= 2.0.1-1), rp1-gpclk-dkms (<< 3~)
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/WsprryPi/WsprryPi
+Description: WsprryPi station daemon and maintenance tools
+ Station service, recovery, diagnostics, and device management for Raspberry Pi OS.
+Filename: pool/apt-20261224.1/wsprrypi-core_4.0.0~rc.2.7-1+bookworm.7_arm64.deb
+Size: 4482100
+SHA256: 0d48ad99917ba730991bf1b4bbdb9833f8ad3831b898fc46c13c9556c4dcd32e
+
+Package: wsprrypi-web
+Source: wsprrypi
+Version: 4.0.0~rc.2.7-1+bookworm.7
+Architecture: all
+Maintainer: WsprryPi Project <noreply@github.com>
+Installed-Size: 5011
+Pre-Depends: python3
+Depends: wsprrypi-core (= 4.0.0~rc.2.7-1+bookworm.7), apache2, php, libapache2-mod-php
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/WsprryPi/WsprryPi
+Description: WsprryPi station browser interface
+ Browser service and matching web assets for a WsprryPi station.
+Filename: pool/apt-20261224.1/wsprrypi-web_4.0.0~rc.2.7-1+bookworm.7_all.deb
+Size: 1574936
+SHA256: ad46bcbbcab8e15753213584850611300b04a50d7439864f2d799d783bced131
+
+Package: wsprrypi
+Version: 4.0.0~rc.2.7-1+bookworm.7
+Architecture: all
+Maintainer: WsprryPi Project <noreply@github.com>
+Installed-Size: 10
+Depends: wsprrypi-core (= 4.0.0~rc.2.7-1+bookworm.7), wsprrypi-web (= 4.0.0~rc.2.7-1+bookworm.7)
+Section: hamradio
+Priority: optional
+Homepage: https://github.com/WsprryPi/WsprryPi
+Description: WsprryPi station with browser interface
+ Install the station and web interface together. Install wsprrypi-core alone
+ for a headless station.
+Filename: pool/apt-20261224.1/wsprrypi_4.0.0~rc.2.7-1+bookworm.7_all.deb
+Size: 2556
+SHA256: 92ff607e893861b67c010620f78f8d3c091d90dbfba32941d9da5344fbc2be9a
+
