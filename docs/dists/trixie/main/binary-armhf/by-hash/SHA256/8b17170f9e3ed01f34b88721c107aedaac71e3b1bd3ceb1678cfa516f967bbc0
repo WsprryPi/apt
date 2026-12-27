@@ -1,0 +1,24 @@
+Package: picotool
+Version: 2.3.1-1+wsprrypi13u1
+Architecture: armhf
+Section: utils
+Priority: optional
+Maintainer: WsprryPi Project <noreply@github.com>
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.5), libstdc++6 (>= 13.1), libusb-1.0-0 (>= 2:1.0.8)
+Description: Raspberry Pi Pico USB tool (WsprryPi build for trixie)
+ Shared command-line tool for inspecting and programming Pico devices.
+Filename: pool/apt-20261227.1/picotool_2.3.1-1+wsprrypi13u1_armhf.deb
+Size: 415436
+SHA256: d2e86a5a9de0e28f9301af816f43c438e45f46c570f802cbd3ddda70d4cabddd
+
+Package: wsprrypi-archive-keyring
+Version: 1
+Architecture: all
+Section: misc
+Priority: optional
+Maintainer: WsprryPi Project <noreply@github.com>
+Description: OpenPGP public keys for the WsprryPi APT archive
+Filename: pool/apt-20261227.1/wsprrypi-archive-keyring_1_all.deb
+Size: 20672
+SHA256: ed3c3d2b304ff90f3a0d2cdfbda5b731229273be95282846d36671c933be8fec
+
