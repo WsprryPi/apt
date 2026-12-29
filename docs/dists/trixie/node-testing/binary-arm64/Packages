@@ -1,49 +1,49 @@
 Package: wsprrypi-core
 Source: wsprrypi
-Version: 4.0.0~rc.2.8-1+trixie.1
+Version: 4.0.0~rc.3-1+trixie.1
 Architecture: arm64
 Maintainer: WsprryPi Project <noreply@github.com>
-Installed-Size: 18190
-Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libgcc-s1 (>= 4.5), libgpiod3 (>= 2.1), libsqlite3-0 (>= 3.7.14), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libsystemd0, python3, systemd, passwd, udev, age, ca-certificates, libusb-1.0-0, chrony | time-daemon, picotool (>= 2.3.0), picotool (<< 3~)
+Installed-Size: 18198
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libgcc-s1 (>= 4.5), libgpiod3 (>= 2.1), libsqlite3-0 (>= 3.7.14), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libsystemd0, python3, systemd, passwd, udev, age, ca-certificates, libusb-1.0-0, chrony, picotool (>= 2.3.0), picotool (<< 3~)
 Suggests: rp1-gpclk-dkms
 Section: hamradio
 Priority: optional
 Homepage: https://github.com/WsprryPi/WsprryPi
 Description: WsprryPi station daemon and maintenance tools
  Station service, recovery, diagnostics, and device management for Raspberry Pi OS.
-Filename: pool/apt-20261227.1/wsprrypi-core_4.0.0~rc.2.8-1+trixie.1_arm64.deb
-Size: 4507460
-SHA256: 6b1bf62a44cea522756ba7bfb40f5a8644eefbc27b7ae71df661913aea8be1b2
+Filename: pool/apt-20261229.1/wsprrypi-core_4.0.0~rc.3-1+trixie.1_arm64.deb
+Size: 4515648
+SHA256: 54322236989b9c3360063e5b41e4b526e3e65c476ead27252f98665145fbf252
 
 Package: wsprrypi-web
 Source: wsprrypi
-Version: 4.0.0~rc.2.8-1+trixie.1
+Version: 4.0.0~rc.3-1+trixie.1
 Architecture: all
 Maintainer: WsprryPi Project <noreply@github.com>
-Installed-Size: 4966
-Depends: wsprrypi-core (= 4.0.0~rc.2.8-1+trixie.1), apache2, php, libapache2-mod-php
+Installed-Size: 4957
+Depends: wsprrypi-core (= 4.0.0~rc.3-1+trixie.1), apache2, php, libapache2-mod-php, python3-apt, gpgv
 Section: hamradio
 Priority: optional
 Homepage: https://github.com/WsprryPi/WsprryPi
 Description: WsprryPi station browser interface
  Browser service and matching web assets for a WsprryPi station.
-Filename: pool/apt-20261227.1/wsprrypi-web_4.0.0~rc.2.8-1+trixie.1_all.deb
-Size: 1567916
-SHA256: a112f29ce05c9360998e01ab0dbc70a2d5b5ad541128c18262fecc59bcc6c615
+Filename: pool/apt-20261229.1/wsprrypi-web_4.0.0~rc.3-1+trixie.1_all.deb
+Size: 1571164
+SHA256: 3e090795271427a68aff7d0e04e678bc6f49f9f6850fc514cb37dbef47110d93
 
 Package: wsprrypi
-Version: 4.0.0~rc.2.8-1+trixie.1
+Version: 4.0.0~rc.3-1+trixie.1
 Architecture: all
 Maintainer: WsprryPi Project <noreply@github.com>
 Installed-Size: 11
-Depends: wsprrypi-core (= 4.0.0~rc.2.8-1+trixie.1), wsprrypi-web (= 4.0.0~rc.2.8-1+trixie.1)
+Depends: wsprrypi-core (= 4.0.0~rc.3-1+trixie.1), wsprrypi-web (= 4.0.0~rc.3-1+trixie.1)
 Section: hamradio
 Priority: optional
 Homepage: https://github.com/WsprryPi/WsprryPi
 Description: WsprryPi station with browser interface
  Install the station and web interface together. Install wsprrypi-core alone
  for a headless station.
-Filename: pool/apt-20261227.1/wsprrypi_4.0.0~rc.2.8-1+trixie.1_all.deb
-Size: 2972
-SHA256: fef7617acc3aca686e47c0a153c433af2e7de5f93dcd4133d671d9cd6e6f76c8
+Filename: pool/apt-20261229.1/wsprrypi_4.0.0~rc.3-1+trixie.1_all.deb
+Size: 2980
+SHA256: d672c892cca964eb840cd125c0441d5be7d44c449b238383722254ca7b45a296
 

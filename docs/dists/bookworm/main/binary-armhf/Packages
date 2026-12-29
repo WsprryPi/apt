@@ -7,7 +7,7 @@ Maintainer: WsprryPi Project <noreply@github.com>
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.5), libstdc++6 (>= 11), libusb-1.0-0 (>= 2:1.0.8)
 Description: Raspberry Pi Pico USB tool (WsprryPi build for bookworm)
  Shared command-line tool for inspecting and programming Pico devices.
-Filename: pool/apt-20261227.1/picotool_2.3.1-1+wsprrypi12u1_armhf.deb
+Filename: pool/apt-20261229.1/picotool_2.3.1-1+wsprrypi12u1_armhf.deb
 Size: 407696
 SHA256: 617cc77bbfa684633277da57ddd3fbbd833dbce9084676d85d30f23bfc3d8a37
 
@@ -18,7 +18,7 @@ Section: misc
 Priority: optional
 Maintainer: WsprryPi Project <noreply@github.com>
 Description: OpenPGP public keys for the WsprryPi APT archive
-Filename: pool/apt-20261227.1/wsprrypi-archive-keyring_1_all.deb
+Filename: pool/apt-20261229.1/wsprrypi-archive-keyring_1_all.deb
 Size: 20672
 SHA256: ed3c3d2b304ff90f3a0d2cdfbda5b731229273be95282846d36671c933be8fec
 

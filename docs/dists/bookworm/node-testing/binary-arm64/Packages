@@ -1,49 +1,49 @@
 Package: wsprrypi-core
 Source: wsprrypi
-Version: 4.0.0~rc.2.8-1+bookworm.1
+Version: 4.0.0~rc.3-1+bookworm.1
 Architecture: arm64
 Maintainer: WsprryPi Project <noreply@github.com>
-Installed-Size: 18016
-Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34), libgcc-s1 (>= 4.5), libgpiod2 (>= 1.5.1), libsqlite3-0 (>= 3.7.14), libssl3 (>= 3.0.0), libstdc++6 (>= 12), libsystemd0, python3, systemd, passwd, udev, age, ca-certificates, libusb-1.0-0, chrony | time-daemon, picotool (>= 2.3.0), picotool (<< 3~)
+Installed-Size: 18024
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.34), libgcc-s1 (>= 4.5), libgpiod2 (>= 1.5.1), libsqlite3-0 (>= 3.7.14), libssl3 (>= 3.0.0), libstdc++6 (>= 12), libsystemd0, python3, systemd, passwd, udev, age, ca-certificates, libusb-1.0-0, chrony, picotool (>= 2.3.0), picotool (<< 3~)
 Suggests: rp1-gpclk-dkms
 Section: hamradio
 Priority: optional
 Homepage: https://github.com/WsprryPi/WsprryPi
 Description: WsprryPi station daemon and maintenance tools
  Station service, recovery, diagnostics, and device management for Raspberry Pi OS.
-Filename: pool/apt-20261227.1/wsprrypi-core_4.0.0~rc.2.8-1+bookworm.1_arm64.deb
-Size: 4387000
-SHA256: db12f11e65f5050af0e544155e483a6dd6ece0811ac17b8637e37241ca7d51eb
+Filename: pool/apt-20261229.1/wsprrypi-core_4.0.0~rc.3-1+bookworm.1_arm64.deb
+Size: 4395676
+SHA256: bdccf8e3327ab60d590306ca21b6591990aaa762fe9661d0446ff95c6b74a2dc
 
 Package: wsprrypi-web
 Source: wsprrypi
-Version: 4.0.0~rc.2.8-1+bookworm.1
+Version: 4.0.0~rc.3-1+bookworm.1
 Architecture: all
 Maintainer: WsprryPi Project <noreply@github.com>
-Installed-Size: 4966
-Depends: wsprrypi-core (= 4.0.0~rc.2.8-1+bookworm.1), apache2, php, libapache2-mod-php
+Installed-Size: 4957
+Depends: wsprrypi-core (= 4.0.0~rc.3-1+bookworm.1), apache2, php, libapache2-mod-php, python3-apt, gpgv
 Section: hamradio
 Priority: optional
 Homepage: https://github.com/WsprryPi/WsprryPi
 Description: WsprryPi station browser interface
  Browser service and matching web assets for a WsprryPi station.
-Filename: pool/apt-20261227.1/wsprrypi-web_4.0.0~rc.2.8-1+bookworm.1_all.deb
-Size: 1566312
-SHA256: d4fcb6ab055a6655edc90d4152813da84e86c70a742ca1c37c35cb0a3e3d0697
+Filename: pool/apt-20261229.1/wsprrypi-web_4.0.0~rc.3-1+bookworm.1_all.deb
+Size: 1570908
+SHA256: 4b9bd776fbfe4ae26ecae2dc0391e276c44e0fecbb42c2ab5e60eb6a65a86cea
 
 Package: wsprrypi
-Version: 4.0.0~rc.2.8-1+bookworm.1
+Version: 4.0.0~rc.3-1+bookworm.1
 Architecture: all
 Maintainer: WsprryPi Project <noreply@github.com>
 Installed-Size: 11
-Depends: wsprrypi-core (= 4.0.0~rc.2.8-1+bookworm.1), wsprrypi-web (= 4.0.0~rc.2.8-1+bookworm.1)
+Depends: wsprrypi-core (= 4.0.0~rc.3-1+bookworm.1), wsprrypi-web (= 4.0.0~rc.3-1+bookworm.1)
 Section: hamradio
 Priority: optional
 Homepage: https://github.com/WsprryPi/WsprryPi
 Description: WsprryPi station with browser interface
  Install the station and web interface together. Install wsprrypi-core alone
  for a headless station.
-Filename: pool/apt-20261227.1/wsprrypi_4.0.0~rc.2.8-1+bookworm.1_all.deb
+Filename: pool/apt-20261229.1/wsprrypi_4.0.0~rc.3-1+bookworm.1_all.deb
 Size: 2980
-SHA256: c354320bab3487a947635132c115a8f26bdb30c902444feff97ea1e5f7687daf
+SHA256: 0535c14c21f553c82e10a5eb714f2c220eb7d3c148ba187ada7d899ff49c2e52
 
